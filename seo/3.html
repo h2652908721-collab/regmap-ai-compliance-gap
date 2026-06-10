@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Content Moderation AI Regulatory Requirements — RegMap</title>
+<meta name="description" content="If you're building or deploying an AI-powered content moderation system right now, you've probably noticed the regulatory landscape feels li">
+<meta property="og:type" content="article"><meta property="og:title" content="Content Moderation AI Regulatory Requirements — RegMap">
+<style>
+:root{--ink:#0d1b2a;--bg:#f5f8fb;--card:#fff;--teal:#0b7d73;--muted:#5a6b7b;--line:#e3eaf1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"PingFang SC",system-ui,sans-serif;color:var(--ink);
+background:var(--bg);line-height:1.75;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:0 auto;padding:24px 20px 60px}
+.back{display:inline-block;color:var(--teal);text-decoration:none;font-size:.9rem;margin-bottom:20px}
+h1{font-size:clamp(1.5rem,1.2rem+2vw,2rem);line-height:1.25;letter-spacing:-.02em;margin-bottom:16px}
+.intro{font-size:1.08rem;color:#26323f;margin-bottom:8px}
+h2{font-size:1.15rem;margin:26px 0 6px;letter-spacing:-.01em}
+p{margin-bottom:6px;color:#2c3a47}
+.takeaway{background:#e3f4f1;border-left:3px solid var(--teal);border-radius:10px;
+padding:16px 18px;margin:28px 0;font-weight:600}
+.cta{display:block;text-align:center;background:linear-gradient(135deg,#0e9488,#0b7d73);
+color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:12px;margin:24px 0}
+.disc{background:#fff8ec;border:1px solid #f4e3c1;color:#7a5c1e;border-radius:10px;
+padding:12px 14px;font-size:.82rem;line-height:1.6;margin-top:24px}
+footer{color:#8a98a6;font-size:.78rem;margin-top:20px;text-align:center}
+</style></head><body><div class="wrap">
+<a class="back" href="../index.html">← Back to RegMap</a>
+<h1>Content Moderation AI Regulatory Requirements</h1>
+<p class="intro">If you're building or deploying an AI-powered content moderation system right now, you've probably noticed the regulatory landscape feels like it's shifting under your feet every few months. One week it's the EU AI Act, next week it's platform-specific policies, and somewhere in the middle you're trying to ship a product that actually works. This article is a practical orientation — not legal advice — for anyone trying to understand what obligations are emerging and where to focus first.</p>
+<h2>Why Content Moderation AI Is a High-Risk Category</h2><p>Most major AI regulatory frameworks single out content moderation as a sensitive use case because the stakes are asymmetric: get it wrong and you're either letting harmful content through or silencing legitimate speech at scale. The EU AI Act, for example, places certain automated moderation systems in elevated risk tiers, which triggers stricter documentation, transparency, and human-oversight requirements. Whether your jurisdiction follows that framework or not, expect regulators everywhere to treat this category with extra scrutiny.</p><h2>Transparency and Explainability Obligations</h2><p>A recurring theme across emerging AI laws is that automated decisions affecting users — including content removal or demotion — must be explainable to the person affected. This doesn't necessarily mean you have to expose your model weights, but it does mean you need a process for telling a user 「why」 their content was actioned and giving them a meaningful way to appeal. The exact standard varies by region and platform size, so treat official guidance or a qualified legal adviser as your source of truth on specifics.</p><h2>Human Oversight and Appeals Requirements</h2><p>Pure end-to-end automation is increasingly difficult to defend legally, especially for high-stakes removals. Most frameworks being drafted or enacted require that a human reviewer be reachable in the appeals loop, particularly where the content relates to political speech, health information, or other sensitive categories. How fast that review must happen and what 「meaningful」 oversight actually means in practice is still being interpreted — check the latest official guidance for your target markets rather than relying on any fixed timeline.</p><h2>Data Governance and Bias Auditing</h2><p>Training data for content moderation models is a regulatory flashpoint. Questions regulators are starting to ask include: was the training data collected lawfully, is it representative of the populations the system affects, and have you tested for disparate impact across demographic groups? Some jurisdictions are moving toward mandatory third-party audits for large platforms, while others are still in consultation phase. Document your data sourcing and bias-testing methodology now — it is much harder to reconstruct after the fact.</p><h2>Platform Size and Jurisdictional Thresholds</h2><p>Many of the most demanding obligations kick in only above certain user-count or revenue thresholds, and those thresholds differ by law. A startup serving a few thousand users faces a very different compliance posture than a platform with tens of millions of monthly actives. Before investing heavily in compliance infrastructure, map your current and projected scale against the specific laws that apply to your operating jurisdictions — the actual numbers and definitions are set by each regulator and change as laws are amended.</p>
+<div class="takeaway">👉 Pick one target market, read its current official AI or platform-liability guidance directly from the regulator's website, and write down the three concrete obligations that apply to your current scale — that single exercise will tell you more than any summary article can.</div>
+<a class="cta" href="../index.html#join">Get the full checklist + early access →</a>
+<div class="disc">⚠️ General reference based on public information — not professional advice. Always verify specifics with official sources or a qualified professional.</div>
+<footer>© RegMap</footer>
+</div></body></html>
